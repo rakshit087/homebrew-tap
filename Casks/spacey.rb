@@ -1,6 +1,6 @@
 cask "spacey" do
-  version "0.2.0"
-  sha256 "af6f8be7933e7ef6d6ada69d9eb9ffe1fbf8f3f5d77ee17a32a37ac4447a0603"
+  version "0.3.0"
+  sha256 "0b2f5b2dfe83015eddc3c6815f9d5c303771cc5dc86dad29c6bdc1b23b1ff8fb"
 
   url "https://github.com/rakshit087/spacey/releases/download/v#{version}/Spacey-#{version}.dmg"
   name "Spacey"
